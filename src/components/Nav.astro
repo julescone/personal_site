@@ -15,13 +15,13 @@ const links = [
 
 <header
   id="site-nav"
-  class="fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-transparent"
+  class="fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-transparent"
 >
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
     <!-- Logo -->
     <a
       href="#"
-      class="flex items-center gap-2 font-bold text-slate-900 hover:text-accent-600 transition-colors"
+      class="flex items-center gap-2 font-bold text-white hover:text-accent-400 transition-colors"
     >
       <span
         class="w-8 h-8 rounded-lg bg-accent-500 text-white text-sm font-bold grid place-items-center"
@@ -38,7 +38,7 @@ const links = [
           <li>
             <a
               href={link.href}
-              class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-accent-600 rounded-md hover:bg-accent-50 transition-colors"
+              class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-accent-400 rounded-md hover:bg-slate-900 transition-colors"
             >
               {link.label}
             </a>
@@ -62,7 +62,7 @@ const links = [
       id="nav-toggle"
       aria-label="Open menu"
       aria-expanded="false"
-      class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors"
+      class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-slate-900 transition-colors"
     >
       <svg
         id="icon-open"
@@ -92,7 +92,7 @@ const links = [
   <!-- Mobile menu -->
   <div
     id="mobile-menu"
-    class="hidden md:hidden border-t border-slate-100 bg-white/95 backdrop-blur-md"
+    class="hidden md:hidden border-t border-slate-800 bg-black/95 backdrop-blur-md"
   >
     <ul class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-1">
       {
@@ -100,7 +100,7 @@ const links = [
           <li>
             <a
               href={link.href}
-              class="block px-3 py-2.5 text-sm font-medium text-slate-700 hover:text-accent-600 hover:bg-accent-50 rounded-md transition-colors"
+              class="block px-3 py-2.5 text-sm font-medium text-slate-300 hover:text-accent-400 hover:bg-slate-900 rounded-md transition-colors"
             >
               {link.label}
             </a>
@@ -147,7 +147,7 @@ const links = [
   // Add shadow to nav on scroll
   const nav = document.getElementById('site-nav');
   window.addEventListener('scroll', () => {
-    nav?.classList.toggle('border-slate-200', window.scrollY > 10);
+    nav?.classList.toggle('border-slate-800', window.scrollY > 10);
     nav?.classList.toggle('border-transparent', window.scrollY <= 10);
   }, { passive: true });
 </script>
